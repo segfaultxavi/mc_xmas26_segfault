@@ -1,0 +1,49 @@
+================================================================
+
+Title                   : Hearths
+Filename                : mc_xmas26_segfault.bsp
+Author(s)               : SegfaultXavi
+Email Address           : xavi@qojat.com
+Description             : Secret-hunting, non-violent, environmental storytelling kind of experimental map
+Special Thanks	        : Sprony for organizing, everybody whose work I reused, everybody at Map Center, and the whole Quake mapping community, I guess?
+
+================================================================
+
+* Play Information *
+
+Level Name              : Hearths
+
+Single Player           : yes
+Cooperative 1-32 Player : yes, 4 player starts (1 standard + 3 co-op)
+Deathmatch 2-32 Player  : 6 deathmatch starts included, but not really the point of the map 
+Difficulty Settings     : yes
+
+Music track used        : track 5
+New Sounds              : yes
+New Graphics            : yes
+Sound Track             : original ID1 track
+Demos Replaced          : no
+Map source included     : yes
+
+Halloween jam 2026 small portraits created by Benoit "Bal" Stordeur.
+Additional sounds from freesound.com, plus some manual mixing.
+Addittional textures are CC0 from Google Images, plus some manual twiddling.
+
+
+Software needed to play : Tested in Ironwail.
+
+Comments                : My first entry to a jam. Please bear with me. I don't know if this idea has already been overdone to death, but I wanted to do a map based on secret-hunting rather than slaughtering monsters. I think it fits the Xmas spirit better :) My brushwork was not on par with my expectations, though, so you'll see many "Minecraft day 1" houses. Oh well. I hope gameplay and environmental storytelling make up for it!
+
+
+* Construction *
+
+Base            : From scratch
+Build Time      : The allotted 3 weeks, plus several sleepless nights of tossing and turning and wallowing in self-doubt.
+
+System Used     : Windows 11
+Lighting        : -extra4 -bounce 3
+
+
+Texture wads used: wrath_e1m1.wad, wrath_e1m2.wad, wrath_e1m3.wad, wrath_e1m4.wad, wrath_e1m5.wad, {wrath_e1m2.wad, xmasjam_sock.wad, ad_xmaspresents.wad
+Editor(s) used  : TrenchBroom
+Known Bugs      : None
