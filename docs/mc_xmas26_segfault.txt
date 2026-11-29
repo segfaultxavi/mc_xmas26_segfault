@@ -27,6 +27,7 @@ Map source included     : yes
 
 Halloween jam 2026 small portraits created by Benoit "Bal" Stordeur.
 Additional sounds from freesound.com, plus some manual mixing.
+Guard shout: “man screaming HEY breaking voice.wav” by klankbeeld, via Freesound, licensed under CC BY 4.0. Plus pitch shifting.
 Addittional textures are CC0 from Google Images, plus some manual twiddling.
 
 
