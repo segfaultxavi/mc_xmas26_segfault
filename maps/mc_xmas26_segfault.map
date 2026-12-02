@@ -19600,3 +19600,11 @@
 ( 1600 -1008 392 ) ( 1600 -1008 393 ) ( 1600 -1007 392 ) trigger [ 0 1 0 16 ] [ 0 0 -1 8 ] 180 1 1
 }
 }
+// entity 543
+{
+"classname" "ambient_custom_sound"
+"origin" "1488 -1128 440"
+"noise" "mc_xmas26_segfault/snore.wav"
+"speed" "2"
+"_tb_layer" "41"
+}
