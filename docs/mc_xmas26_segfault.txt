@@ -33,7 +33,7 @@ Addittional textures are CC0 from Google Images, plus some manual twiddling.
 
 Tested in ironwail-0.8.1, quakespasm-0.97.0, vkQuake-1.37.0
 
-Comments                : My first entry to a jam. Please bear with me. I don't know if this idea has already been overdone to death, but I wanted to do a map based on secret-hunting rather than slaughtering monsters. I think it fits the Xmas spirit better :) My brushwork was not on par with my expectations, though, so you'll see many "Minecraft day 1" houses. Oh well. I hope gameplay and environmental storytelling make up for it!
+Comments                : My first entry to a jam. Please bear with me. I don't know if this idea has already been overdone to death, but I wanted to do a map based on storytelling and secret-hunting rather than slaughtering monsters. I think it fits the Xmas spirit better :) My brushwork was not on par with my expectations, though, so you'll see many "Minecraft day 1" houses. Oh well. I hope gameplay and environmental storytelling make up for it!
 
 
 * Construction *
